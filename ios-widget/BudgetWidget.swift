@@ -122,7 +122,7 @@ struct BudgetWidgetView: View {
       Text(money(cents))
         .font(.subheadline.weight(.bold))
         .monospacedDigit()
-        .foregroundStyle(cents < 0 ? .red : .primary)
+        .foregroundStyle(cents < 0 ? Color.red : Color.primary)
     }
   }
 
